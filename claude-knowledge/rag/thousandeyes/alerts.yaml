@@ -1,0 +1,47 @@
+eventId: '446192921-119034123'
+alert:
+  severity: Major
+  dateStartZoned: '2022-05-02 17:20:00 UTC'
+  apiLinks:
+    - rel: related
+      href: 'https://api.thousandeyes.com/v4/tests/2854771'
+    - rel: data
+      href: 'https://api.thousandeyes.com/v4/web/http-server/2854771'
+  testLabels: []
+  active: 1
+  ruleExpression: Response Time ≥ 0 ms
+  type: HTTP Server
+  ruleAid: 11626
+  agents:
+    - dateStart: '2022-05-02 17:20:00'
+      active: 1
+      metricsAtStart: 'Response Time: 510 ms'
+      metricsAtEnd: ''
+      permalink: 'https://app.thousandeyes.com/alerts/list/?__a=11626&alertId=119034123&agentId=3'
+      agentId: 3
+      agentName: Singapore
+    - dateStart: '2022-05-02 17:20:00'
+      active: 1
+      metricsAtStart: 'Response Time: 81 ms'
+      metricsAtEnd: ''
+      permalink: 'https://app.thousandeyes.com/alerts/list/?__a=11626&alertId=119034123&agentId=4'
+      agentId: 4
+      agentName: 'Tokyo, Japan'
+    - dateStart: '2022-05-02 17:20:00'
+      active: 1
+      metricsAtStart: 'Response Time: 286 ms'
+      metricsAtEnd: ''
+      permalink: 'https://app.thousandeyes.com/alerts/list/?__a=11626&alertId=119034123&agentId=27674'
+      agentId: 27674
+      agentName: 'Austin, TX'
+  testTargetsDescription:
+    - 'http://google.com'
+  violationCount: 3
+  dateStart: '2022-05-02 17:20:00'
+  ruleName: 'AI - AG - Http - Webhook Sample'
+  testId: 2854771
+  alertId: 119034123
+  ruleId: 4735623
+  permalink: 'https://app.thousandeyes.com/alerts/list/?__a=11626&alertId=119034123'
+  testName: 'AI - AG - Http - Webhook Sample'
+eventType: ALERT_NOTIFICATION_TRIGGER

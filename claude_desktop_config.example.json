@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "network-rag": {
+      "command": "python",
+      "args": ["/absolute/path/to/network-rag-mcp/server.py"],
+      "env": {}
+    }
+  }
+}

@@ -1,0 +1,62 @@
+type: array
+items:
+  type: object
+  properties:
+    name:
+      type: string
+      description: Name of the device
+    lat:
+      type: number
+      format: float
+      description: Latitude of the device
+    lng:
+      type: number
+      format: float
+      description: Longitude of the device
+    address:
+      type: string
+      description: Physical address of the device
+    notes:
+      type: string
+      description: Notes for the device, limited to 255 characters
+    tags:
+      type: array
+      items:
+        type: string
+      description: List of tags assigned to the device
+    networkId:
+      type: string
+      description: ID of the network the device belongs to
+    serial:
+      type: string
+      description: Serial number of the device
+    model:
+      type: string
+      description: Model of the device
+    imei:
+      type: string
+      description: IMEI of the device, if applicable
+    mac:
+      type: string
+      description: MAC address of the device
+    lanIp:
+      type: string
+      description: LAN IP address of the device
+    firmware:
+      type: string
+      description: Firmware version of the device
+    productType:
+      type: string
+      description: Product type of the device
+    details:
+      type: array
+      items:
+        type: object
+        properties:
+          name:
+            type: string
+            description: Additional property name
+          value:
+            type: string
+            description: Additional property value
+      description: Additional device information

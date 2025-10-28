@@ -1,0 +1,11 @@
+{
+  "_time": "2023-10-01T12:00:00.000-07:00",
+  "host": "webserver1",
+  "source": "/var/log/access.log",
+  "sourcetype": "access_combined",
+  "src": "10.9.8.7",
+  "dst": "10.9.8.6",
+  "action": "login",
+  "status": 200,
+  "_raw": "10.9.8.7 - - [01/Oct/2023:12:00:00 -0700] \"GET /index.html HTTP/1.1\" 200 1234"
+}

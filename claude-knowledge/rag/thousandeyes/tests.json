@@ -1,0 +1,25 @@
+{
+  "test": [
+    {
+      "enabled": 1,
+      "testId": 1586,
+      "testName": "API network test addition for www.thousandeyes.com",
+      "interval": 300,
+      "server": "www.thousandeyes.com:80",
+      "agents": [
+        {
+          "agentId": 113,
+          "agentName": "Bucharest, Romania",
+          "location": "Bucuresti, Romania",
+          "countryId": "RO",
+          "ipAddress": "89.36.27.146",
+          "prefix": "89.36.24.0/21",
+          "network": "HOSTWAY ROMANIA SRL (AS 39756)",
+          "public": 1
+        }
+      ],
+      "createdBy": "Dave Fraleigh (dave@thousandeyes.com)",
+      "createdDate": "2013-06-12 01:22:40"
+    }
+  ]
+}
